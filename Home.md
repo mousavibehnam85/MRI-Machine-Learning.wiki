@@ -14,7 +14,8 @@ def extract_and_save_images(image_path, output_directory, num_rows=5, num_cols=1
                 os.remove(file_path)
     else:
         os.makedirs(output_directory)
-#If the directory already exists, it will not raise an error, but if any part of the path already exists as a file, it will raise an OSError.               
+
+# If the directory already exists, it will not raise an error, but if any part of the path already exists as a file, it will raise an OSError.               
 
     # Load the image
     img = Image.open(image_path).convert('L')  # Convert to grayscale
