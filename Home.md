@@ -1,7 +1,9 @@
 This code is written in Jupyter. The first section accesses the image files. There are 2 5*10 arrays of affected and un-affected brain MRI images. It extracts all the 100 images into two directories: "extraction_with_tumor" and "extraction_without_tumor". This section of the code is as follow:
            # Start of the code: 
-m=1
 
+# If the directory already exists, it will not raise an error, but if any part of the path already exists as a file, it will raise an OSError.               
+
+    # Load the image
 from PIL import Image
 import os
 
@@ -15,9 +17,6 @@ def extract_and_save_images(image_path, output_directory, num_rows=5, num_cols=1
     else:
         os.makedirs(output_directory)
 
-# If the directory already exists, it will not raise an error, but if any part of the path already exists as a file, it will raise an OSError.               
-
-    # Load the image
     img = Image.open(image_path).convert('L')  # Convert to grayscale
 
     # Calculate the width and height of each extracted image
