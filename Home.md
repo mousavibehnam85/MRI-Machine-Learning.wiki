@@ -3,7 +3,7 @@ Welcome to the MRI-Machine-Learning wiki!
 This code is written in Jupyter. The first section accesses the image files. There are 2 5*10 arrays of affected and un-affected brain MRI images. It extracts all the 100 images into two directories: "extraction_with_tumor" and "extraction_without_tumor". This section of the code is as follow:
 
 # Start of the code
-
+m=1
 from PIL import Image
 import os
 
