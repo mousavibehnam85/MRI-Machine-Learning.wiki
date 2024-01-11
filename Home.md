@@ -4,7 +4,7 @@ import os
  from PIL import Image
 import os
 
-    def extract_and_save_images(image_path, output_directory, num_rows=5, num_cols=10):
+def extract_and_save_images(image_path, output_directory, num_rows=5, num_cols=10):
     # Create the output directory or clear its contents if it exists
     if os.path.exists(output_directory):
         for file in os.listdir(output_directory): #os.listdir() function in Python is used to obtain a list of filenames in a specified directory. 
