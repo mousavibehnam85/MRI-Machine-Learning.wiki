@@ -1,3 +1,5 @@
+This code is written to extract the MRI images from 2 arrays of 5*10 brain MRI. After the extraction it divides the images to two test and train set and after training evaluates the accuracy in distinguishing wether and image shows cancerous brain MRI or a healthy brain MRI.
+#
    from PIL import Image
    import os
 
