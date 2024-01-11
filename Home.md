@@ -55,9 +55,17 @@ without_tumor_path = os.path.join(directory, without_tumor_filename)
 output_directory_with_tumor = os.path.join(directory, 'extraction_with_tumor')
 output_directory_without_tumor = os.path.join(directory, 'extraction_without_tumor')
 
+# One of the 5*10 MRI arrays is shown below:
+
+<img width="613" alt="With_Tumor" src="https://github.com/mousavibehnam85/MRI-Machine-Learning/assets/154640858/e53854e2-1cf4-44cf-860a-b4c1176491aa">
+
+
+
 # Extract and save images to respective directories
 extract_and_save_images(with_tumor_path, output_directory_with_tumor)
 extract_and_save_images(without_tumor_path, output_directory_without_tumor)
+
+# After the extraction:
 
 <img width="612" alt="MRI-Extraction" src="https://github.com/mousavibehnam85/MRI-Machine-Learning/assets/154640858/a1773b80-05e6-4517-9e79-a548793d58a3">
 
