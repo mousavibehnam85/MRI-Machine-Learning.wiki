@@ -29,6 +29,10 @@ def display_all_extracted_images(extracted_directory):
 
     plt.tight_layout()
     plt.show()
+# This is one the 5*10 cancerous brain MRI arrays:
+
+<img width="613" alt="With_Tumor" src="https://github.com/mousavibehnam85/MRI-Machine-Learning/assets/154640858/c14d8beb-c74d-46b1-9809-4caf85013236">
+
 
 # Define the directory containing the extracted images
 directory = '/Users/behnam/python-projects/Neural Network/image_Tumor_brain'
