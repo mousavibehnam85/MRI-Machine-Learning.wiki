@@ -58,3 +58,6 @@ output_directory_without_tumor = os.path.join(directory, 'extraction_without_tum
 # Extract and save images to respective directories
 extract_and_save_images(with_tumor_path, output_directory_with_tumor)
 extract_and_save_images(without_tumor_path, output_directory_without_tumor)
+
+<img width="612" alt="MRI-Extraction" src="https://github.com/mousavibehnam85/MRI-Machine-Learning/assets/154640858/a1773b80-05e6-4517-9e79-a548793d58a3">
+
