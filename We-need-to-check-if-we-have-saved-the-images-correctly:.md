@@ -35,16 +35,16 @@ def display_all_extracted_images(extracted_directory):
 
 
 # Define the directory containing the extracted images
-directory = '/Users/behnam/python-projects/Neural Network/image_Tumor_brain'
-extracted_with_tumor_directory = os.path.join(directory, 'extraction_with_tumor')
-extracted_without_tumor_directory = os.path.join(directory, 'extraction_without_tumor')
+    directory = '/Users/behnam/python-projects/Neural Network/image_Tumor_brain'
+    extracted_with_tumor_directory = os.path.join(directory, 'extraction_with_tumor')
+    extracted_without_tumor_directory = os.path.join(directory, 'extraction_without_tumor')
 
 # Display all extracted images from both 'with_tumor' and 'without_tumor' directories
-print("Extracted images from 'with_tumor' directory:")
-display_all_extracted_images(extracted_with_tumor_directory)
+    print("Extracted images from 'with_tumor' directory:")
+    display_all_extracted_images(extracted_with_tumor_directory)
 
-print("Extracted images from 'without_tumor' directory:")
-display_all_extracted_images(extracted_without_tumor_directory)
+    print("Extracted images from 'without_tumor' directory:")
+    display_all_extracted_images(extracted_without_tumor_directory)
 
 
 <img width="1126" alt="Screen Shot 2024-01-10 at 6 32 16 PM" src="https://github.com/mousavibehnam85/MRI-Machine-Learning/assets/154640858/e4e6f93b-4d7b-4bf5-bd2f-f53dd99ec5cc">
