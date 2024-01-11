@@ -47,15 +47,15 @@ This code is written to extract the MRI images from 2 arrays of 5*10 brain MRI. 
             count += 1
 
 # Define paths and directories
-directory = '/Users/behnam/python-projects/Neural Network/image_Tumor_brain'
-with_tumor_filename = 'with_tumor.png'
-without_tumor_filename = 'without_tumor.png'
+    directory = '/Users/behnam/python-projects/Neural Network/image_Tumor_brain'
+    with_tumor_filename = 'with_tumor.png'
+    without_tumor_filename = 'without_tumor.png'
 
-with_tumor_path = os.path.join(directory, with_tumor_filename)
-without_tumor_path = os.path.join(directory, without_tumor_filename)
+    with_tumor_path = os.path.join(directory, with_tumor_filename)
+    without_tumor_path = os.path.join(directory, without_tumor_filename)
 
-output_directory_with_tumor = os.path.join(directory, 'extraction_with_tumor')
-output_directory_without_tumor = os.path.join(directory, 'extraction_without_tumor')
+    output_directory_with_tumor = os.path.join(directory, 'extraction_with_tumor')
+    output_directory_without_tumor = os.path.join(directory, 'extraction_without_tumor')
 
 # Extract and save images to respective directories
 extract_and_save_images(with_tumor_path, output_directory_with_tumor)
