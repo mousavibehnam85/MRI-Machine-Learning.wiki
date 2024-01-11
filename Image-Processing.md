@@ -59,3 +59,6 @@
 # Fit the model to the training data
     model.fit(X_train, y_train, epochs=10, batch_size=32)
 
+# The code runs correctly
+
+<img width="612" alt="Running the code" src="https://github.com/mousavibehnam85/MRI-Machine-Learning/assets/154640858/0ecf5d80-eff4-46c4-ae7c-85495dcc87ab">
